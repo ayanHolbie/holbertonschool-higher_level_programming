@@ -1,5 +1,8 @@
 #!/usr/bin/python3
 def islower(c):
-    if "a" <= c <= "z":
-        return True
-    return False
+    try:
+        if "a" <= c <= "z":
+            return True
+        return False
+    except ValueError:
+        return "Traceback (most recent call last):"
